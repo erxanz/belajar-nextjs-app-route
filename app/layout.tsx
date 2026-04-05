@@ -27,7 +27,19 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+        <header className="flex justify-center">
+          <h1>My App</h1>
+        </header>
+
+        <main>
+          {children}
+        </main>
+
+        <footer className="flex justify-center bottom-0 pt-20">
+          <p>Copyright © 2023 My App. All rights reserved.</p>
+        </footer>
+      </body>
     </html>
   );
 }
